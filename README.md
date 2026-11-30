@@ -2,7 +2,7 @@
 
 ## Présentation du projet
 * **Nom du projet :** Analyse de données environnementales et Open Science
-* **Étudiants (Binôme) :** [beloufa soulef]et [aatik hayet]
+* **Étudiants (Binôme) : beloufa soulefet aatik hayet
 Analyse des données météorologiques (évolution de la température et des précipitations) dans un cadre de science ouverte (Open Science).:** Suivi et analyse des paramètres météorologiques (température et précipitations)
 * **Objectif de l'analyse :** Explorer, analyser et visualiser l'évolution de la température et des précipitations à partir d'un jeu de données météorologiques, tout en appliquant les principes de la science ouverte et de la reproductibilité.
 
